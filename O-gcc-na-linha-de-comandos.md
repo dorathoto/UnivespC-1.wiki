@@ -1,0 +1,1 @@
+Aqui você tem um [Guia Básico de Compilação com GCC](https://medium.com/@aledruetta/guia-básico-de-compilação-com-gcc-7516912df0bb) para usar o compilador na linha de comandos.
